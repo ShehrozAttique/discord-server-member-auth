@@ -4,8 +4,7 @@
     "description": "A Discord bot for member authentication using email address and OTP",
     "main": "bot.js",
     "scripts": {
-      "start": "node bot.js",
-      "preinstall": "node dist/setup.js"
+      "start": "node bot.js"
     },
     "dependencies": {
       "discord.js": "^13.1.0",
